@@ -4,7 +4,7 @@
   "room": "praychat",
   "siteId": "praychat",
   "files": {
-    "factory.js": "541e5ef91c232d2bc9dcbb064aa82490dd4df636f5ab038e8717a9698638e1ae",
+    "factory.js": "91d314493f632b9b1af6ddbd4d0a49ee49d85f60595ef6b25c2e66ff919f35f5",
     "factory-md.js": "a85d72411affc145cd3b3dc28831449bc053863eb3d6f8387cff6268cca5ab18",
     "factory-more.js": "bd2523a786babb49b55a35c864285d8aa45b7f9e8bba9e199c0c1490905bd43f",
     "factory-discover.js": "13f27ef9a785fa4c18a2e87478bcae698e479d7139282ab691362dd898918820",
@@ -16,5 +16,5 @@
     "takedown.js"
   ],
   "exceptions": "see subx-factory EXCEPTIONS.md",
-  "stampedAt": "2026-12-09T21:28:21Z"
+  "stampedAt": "2026-12-10T19:59:05Z"
 }
