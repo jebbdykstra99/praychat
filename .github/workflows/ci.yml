@@ -10,6 +10,6 @@ jobs:
   check:
     uses: jebbdykstra99/subx-factory/.github/workflows/room-static-check.yml@a03e1114be7680216c62f49c7e1122015ab1ec3a
     with:
-      expect_indexable: false
+      expect_indexable: true
       fail_on_stale: false
       factory_ref: a03e1114be7680216c62f49c7e1122015ab1ec3a
