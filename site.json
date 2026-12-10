@@ -6,7 +6,7 @@
   "composePlaceholder": "Share a request, a thanks, or a prayer.",
   "earlyWelcome": false,
   "dms": false,
-  "emptyState": "Pick a nest or share a prayer request. Sign in to post (18+). Guests can read. No health details about named people. Preview only.",
+  "emptyState": "Pick a nest or share a prayer request. Sign in to post (18+). Guests can read. No health details about named people.",
   "places": [
     {
       "tag": "Explore",
@@ -313,13 +313,13 @@
     ],
     "notes": "Followable prayer desks across faiths. Independent room, not a church. No health details about named people, no fundraising asks."
   },
-  "trustBlurb": "Prayer across every faith. Not a church. Not medical or crisis advice. In the U.S., call or text 988 in a crisis. Preview only.",
+  "trustBlurb": "Prayer across every faith. Not a church. Not medical or crisis advice. In the U.S., call or text 988 in a crisis.",
   "rail": {
     "kind": "room-brief",
     "title": "Room Brief",
     "kicker": "Prayer across faiths",
-    "meta": "Preview · 18+ to post",
-    "footer": "Not medical, legal, or crisis advice. No health details about named people. No fundraising asks. Preview only.",
+    "meta": "Beta · 18+ to post",
+    "footer": "Not medical, legal, or crisis advice. No health details about named people. No fundraising asks.",
     "porch": {
       "prompt": "What are you carrying today?",
       "dwellMs": 9000,
@@ -336,7 +336,7 @@
         "headline": "House rules for prayer requests",
         "url": "https://praychat.com/guidelines.html",
         "snippet": "No health details about named people. No donation or fundraising asks. Report scams and spam.",
-        "meta": "Preview · 18+ to post"
+        "meta": "Beta · 18+ to post"
       },
       {
         "tag": "Support",
@@ -368,8 +368,6 @@
     "accentOn": "#ffffff"
   },
   "features": {},
-  "preview": true,
-  "robots": "noindex, nofollow",
   "stories": {
     "enabled": false
   },
