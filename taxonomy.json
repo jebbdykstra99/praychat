@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "name": "Prayer across faiths",
+  "symbolPrefix": "#",
+  "topics": [
+    {
+      "id": "prayer-requests",
+      "label": "Prayer Requests",
+      "kind": "theme",
+      "blurb": "Ask others to pray, without private details.",
+      "followDefault": true,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "prayer-requests"
+    },
+    {
+      "id": "gratitude",
+      "label": "Gratitude",
+      "kind": "theme",
+      "blurb": "Thanks, answered prayers, and small mercies.",
+      "followDefault": true,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "gratitude"
+    },
+    {
+      "id": "daily-prayer",
+      "label": "Daily Prayer",
+      "kind": "theme",
+      "blurb": "Morning, evening, and mealtime prayers from any tradition.",
+      "followDefault": true,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "daily-prayer"
+    },
+    {
+      "id": "scripture-and-texts",
+      "label": "Scripture & Texts",
+      "kind": "theme",
+      "blurb": "Sacred writings and prayers in the public domain, shared with the source.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "scripture-and-texts"
+    },
+    {
+      "id": "interfaith",
+      "label": "Interfaith",
+      "kind": "theme",
+      "blurb": "Questions and kindness between traditions.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "interfaith"
+    },
+    {
+      "id": "grief-and-comfort",
+      "label": "Grief & Comfort",
+      "kind": "theme",
+      "blurb": "Sit with loss together. Gentle words only.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "grief-and-comfort"
+    },
+    {
+      "id": "intentions-for-the-world",
+      "label": "Intentions for the World",
+      "kind": "theme",
+      "blurb": "Peace, justice, the hungry, the displaced, and those in harm’s way.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "intentions-for-the-world"
+    },
+    {
+      "id": "praise-and-music",
+      "label": "Praise & Music",
+      "kind": "theme",
+      "blurb": "Hymns, chants, psalms, and songs of praise, with the source named.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "praise-and-music"
+    }
+  ],
+  "defaultWatchlist": [
+    "prayer-requests",
+    "gratitude",
+    "daily-prayer"
+  ],
+  "notes": "Followable prayer desks across faiths. Independent room, not a church. No health details about named people, no fundraising asks."
+}

@@ -1,0 +1,386 @@
+{
+  "siteId": "praychat",
+  "name": "praychat",
+  "domain": "praychat.com",
+  "tagline": "Pray together, across faiths.",
+  "composePlaceholder": "Share a request, a thanks, or a prayer.",
+  "earlyWelcome": false,
+  "dms": false,
+  "emptyState": "Pick a nest or share a prayer request. Sign in to post (18+). Guests can read. No health details about named people. Preview only.",
+  "places": [
+    {
+      "tag": "Explore",
+      "title": "Prayer Requests",
+      "snippet": "Ask others to pray, without private details."
+    },
+    {
+      "tag": "Explore",
+      "title": "Gratitude",
+      "snippet": "Thanks, answered prayers, and small mercies."
+    },
+    {
+      "tag": "Explore",
+      "title": "Daily Prayer",
+      "snippet": "Morning, evening, and mealtime prayers from any tradition."
+    },
+    {
+      "tag": "Explore",
+      "title": "Scripture & Texts",
+      "snippet": "Sacred writings and prayers in the public domain, shared with the source."
+    },
+    {
+      "tag": "Explore",
+      "title": "Interfaith",
+      "snippet": "Questions and kindness between traditions."
+    },
+    {
+      "tag": "Explore",
+      "title": "Grief & Comfort",
+      "snippet": "Sit with loss together. Gentle words only."
+    },
+    {
+      "tag": "Explore",
+      "title": "Intentions for the World",
+      "snippet": "Peace, justice, the hungry, the displaced, and those in harm’s way."
+    },
+    {
+      "tag": "Explore",
+      "title": "Praise & Music",
+      "snippet": "Hymns, chants, psalms, and songs of praise, with the source named."
+    }
+  ],
+  "topics": [
+    {
+      "tag": "Explore",
+      "title": "Prayer Requests",
+      "snippet": "Ask others to pray, without private details."
+    },
+    {
+      "tag": "Explore",
+      "title": "Gratitude",
+      "snippet": "Thanks, answered prayers, and small mercies."
+    },
+    {
+      "tag": "Explore",
+      "title": "Daily Prayer",
+      "snippet": "Morning, evening, and mealtime prayers from any tradition."
+    },
+    {
+      "tag": "Explore",
+      "title": "Scripture & Texts",
+      "snippet": "Sacred writings and prayers in the public domain, shared with the source."
+    },
+    {
+      "tag": "Explore",
+      "title": "Interfaith",
+      "snippet": "Questions and kindness between traditions."
+    },
+    {
+      "tag": "Explore",
+      "title": "Grief & Comfort",
+      "snippet": "Sit with loss together. Gentle words only."
+    },
+    {
+      "tag": "Explore",
+      "title": "Intentions for the World",
+      "snippet": "Peace, justice, the hungry, the displaced, and those in harm’s way."
+    },
+    {
+      "tag": "Explore",
+      "title": "Praise & Music",
+      "snippet": "Hymns, chants, psalms, and songs of praise, with the source named."
+    }
+  ],
+  "seedNote": "sample, not mixed into the live feed",
+  "nestGroups": [
+    {
+      "label": "Requests and thanks",
+      "parents": [
+        "prayer-requests",
+        "gratitude",
+        "grief-and-comfort"
+      ]
+    },
+    {
+      "label": "Practice",
+      "parents": [
+        "daily-prayer",
+        "scripture-and-texts",
+        "praise-and-music"
+      ]
+    },
+    {
+      "label": "Together",
+      "parents": [
+        "interfaith",
+        "intentions-for-the-world"
+      ]
+    }
+  ],
+  "nests": [
+    {
+      "slug": "prayer-requests",
+      "label": "Prayer Requests",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Ask others to pray, without private details.",
+      "nav": true,
+      "defaultTopic": true,
+      "empty": "No requests yet. Share one, and keep health details about named people out.",
+      "softLocks": [
+        "no health details about named people",
+        "no fundraising or donation asks"
+      ]
+    },
+    {
+      "slug": "gratitude",
+      "label": "Gratitude",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Thanks, answered prayers, and small mercies.",
+      "nav": true,
+      "defaultTopic": true,
+      "empty": "Nothing here yet. Say what you are thankful for today.",
+      "softLocks": []
+    },
+    {
+      "slug": "daily-prayer",
+      "label": "Daily Prayer",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Morning, evening, and mealtime prayers from any tradition.",
+      "nav": true,
+      "defaultTopic": true,
+      "empty": "No daily prayers yet. Share one you pray, and name its tradition.",
+      "softLocks": []
+    },
+    {
+      "slug": "scripture-and-texts",
+      "label": "Scripture & Texts",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Sacred writings and prayers in the public domain, shared with the source.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No texts yet. Quote a passage and say where it comes from.",
+      "softLocks": [
+        "name the text and translation"
+      ]
+    },
+    {
+      "slug": "interfaith",
+      "label": "Interfaith",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Questions and kindness between traditions.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No threads yet. Ask a respectful question about another tradition.",
+      "softLocks": [
+        "respect every tradition",
+        "no attacks on anyone’s faith"
+      ]
+    },
+    {
+      "slug": "grief-and-comfort",
+      "label": "Grief & Comfort",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Sit with loss together. Gentle words only.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "Nothing here yet. You do not have to say much.",
+      "softLocks": [
+        "no health details about named people",
+        "in the U.S., call or text 988 in a crisis"
+      ]
+    },
+    {
+      "slug": "intentions-for-the-world",
+      "label": "Intentions for the World",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Peace, justice, the hungry, the displaced, and those in harm’s way.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No intentions yet. Name a need, not a name.",
+      "softLocks": []
+    },
+    {
+      "slug": "praise-and-music",
+      "label": "Praise & Music",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Hymns, chants, psalms, and songs of praise, with the source named.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No songs yet. Share a hymn or chant and say where it is from.",
+      "softLocks": [
+        "link to licensed or public-domain recordings only"
+      ]
+    }
+  ],
+  "taxonomy": {
+    "version": 1,
+    "name": "Prayer across faiths",
+    "symbolPrefix": "#",
+    "topics": [
+      {
+        "id": "prayer-requests",
+        "label": "Prayer Requests",
+        "kind": "theme",
+        "blurb": "Ask others to pray, without private details.",
+        "followDefault": true,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "prayer-requests"
+      },
+      {
+        "id": "gratitude",
+        "label": "Gratitude",
+        "kind": "theme",
+        "blurb": "Thanks, answered prayers, and small mercies.",
+        "followDefault": true,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "gratitude"
+      },
+      {
+        "id": "daily-prayer",
+        "label": "Daily Prayer",
+        "kind": "theme",
+        "blurb": "Morning, evening, and mealtime prayers from any tradition.",
+        "followDefault": true,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "daily-prayer"
+      },
+      {
+        "id": "scripture-and-texts",
+        "label": "Scripture & Texts",
+        "kind": "theme",
+        "blurb": "Sacred writings and prayers in the public domain, shared with the source.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "scripture-and-texts"
+      },
+      {
+        "id": "interfaith",
+        "label": "Interfaith",
+        "kind": "theme",
+        "blurb": "Questions and kindness between traditions.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "interfaith"
+      },
+      {
+        "id": "grief-and-comfort",
+        "label": "Grief & Comfort",
+        "kind": "theme",
+        "blurb": "Sit with loss together. Gentle words only.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "grief-and-comfort"
+      },
+      {
+        "id": "intentions-for-the-world",
+        "label": "Intentions for the World",
+        "kind": "theme",
+        "blurb": "Peace, justice, the hungry, the displaced, and those in harm’s way.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "intentions-for-the-world"
+      },
+      {
+        "id": "praise-and-music",
+        "label": "Praise & Music",
+        "kind": "theme",
+        "blurb": "Hymns, chants, psalms, and songs of praise, with the source named.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "praise-and-music"
+      }
+    ],
+    "defaultWatchlist": [
+      "prayer-requests",
+      "gratitude",
+      "daily-prayer"
+    ],
+    "notes": "Followable prayer desks across faiths. Independent room, not a church. No health details about named people, no fundraising asks."
+  },
+  "trustBlurb": "Prayer across every faith. Not a church. Not medical or crisis advice. In the U.S., call or text 988 in a crisis. Preview only.",
+  "rail": {
+    "kind": "room-brief",
+    "title": "Room Brief",
+    "kicker": "Prayer across faiths",
+    "meta": "Preview · 18+ to post",
+    "footer": "Not medical, legal, or crisis advice. No health details about named people. No fundraising asks. Preview only.",
+    "porch": {
+      "prompt": "What are you carrying today?",
+      "dwellMs": 9000,
+      "options": [
+        "A request",
+        "Thanks",
+        "Both"
+      ]
+    },
+    "maxCards": 3,
+    "outbound": [
+      {
+        "tag": "Room",
+        "headline": "House rules for prayer requests",
+        "url": "https://praychat.com/guidelines.html",
+        "snippet": "No health details about named people. No donation or fundraising asks. Report scams and spam.",
+        "meta": "Preview · 18+ to post"
+      },
+      {
+        "tag": "Support",
+        "headline": "In crisis? Call or text 988",
+        "url": "https://988lifeline.org/",
+        "snippet": "In the U.S., call or text 988 any time. This room is not a crisis service. Report posts about harm to a human reviewer.",
+        "meta": "U.S. Suicide & Crisis Lifeline"
+      },
+      {
+        "tag": "SubX room",
+        "headline": "popechat",
+        "url": "https://popechat.com/",
+        "snippet": "Catholic prayer, hymns, and Vatican news in a sister SubX room.",
+        "meta": "Sister room"
+      }
+    ]
+  },
+  "v": 1,
+  "cacheBust": 1,
+  "redditCrosspost": false,
+  "pixel": false,
+  "minAge": 18,
+  "accountsOpen": true,
+  "theme": {
+    "accent": "#4338a8",
+    "accentLight": "#4338a8",
+    "accentDark": "#a9a4f5",
+    "accentFill": "#4338a8",
+    "accentOn": "#ffffff"
+  },
+  "features": {},
+  "preview": true,
+  "robots": "noindex, nofollow",
+  "stories": {
+    "enabled": false
+  },
+  "skin": {
+    "avatarInitials": "PR",
+    "bioDefault": "Pray together, across faiths.",
+    "exploreEmpty": "Nothing in this room matched that.",
+    "profileEmpty": "No posts yet. Hit Post with a request, a thanks, or a prayer.",
+    "guestHandle": "guestpray",
+    "taglineH1": "true",
+    "regNamePlaceholder": "A praychat handle"
+  },
+  "imageUploads": false
+}
