@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="legal-page">
-  <main style="max-width:42rem;margin:2rem auto;padding:0 1.25rem;line-height:1.5">
+  <main class="legal-doc" style="max-width:42rem;margin:2rem auto;padding:0 1.25rem;line-height:1.5">
     <p><a href="/">Back to praychat</a></p>
     <p><strong>Preview only.</strong></p>
     <h1>Pray together, across faiths.</h1>
@@ -56,8 +56,8 @@
 <style>
   .legal-footer{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;display:block!important;visibility:visible!important;
     padding:6px 10px;text-align:center;font:12px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;
-    background:rgba(0,0,0,.92);color:#e7e9ea;border-top:1px solid #2f3336}
-  .legal-footer a{color:#a9a4f5;text-decoration:underline}
+    background:var(--legal-footer-bg, #ffffff);color:var(--legal-footer-ink, #0f1419);border-top:1px solid var(--border, #eff3f4)}
+  .legal-footer a{color:inherit;text-decoration:underline}
   body{padding-bottom:34px}
   .sidebar,.right-panel,.profile-overlay,.chat-overlay,.notif-overlay,.explore-overlay{bottom:34px!important}
   @media (max-width:900px){.legal-footer{display:block!important;transform:none!important}}

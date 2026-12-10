@@ -98,7 +98,7 @@ body {
   transition: color 0.2s, border-color 0.2s, background 0.2s;
 }
 .nav-social-link:hover { color: var(--nav-hover); background: rgba(255,255,255,0.04); }
-.nav-social-link.active { color: var(--nav-active); border-left-color: var(--accent); background: rgba(255,255,255,0.06); }
+.nav-social-link.active { color: var(--nav-active); border-left-color: var(--accent-ink, var(--accent)); background: rgba(255,255,255,0.06); }
 .nav-social-link svg { opacity: 0.75; flex-shrink: 0; }
 .nav-social-link:hover svg, .nav-social-link.active svg { opacity: 1; }
 
@@ -371,7 +371,7 @@ body.right-collapsed .right-panel-tab svg { transform: scaleX(1); }
   cursor: pointer;
 }
 .thoughts-tab:hover { color: var(--text); background: rgba(18,48,58,0.03); }
-.thoughts-tab.active { color: var(--text); border-bottom-color: var(--accent); }
+.thoughts-tab.active { color: var(--text); border-bottom-color: var(--accent-ink, var(--accent)); }
 
 .thoughts-compose-wrap {
   padding: 1.1rem 1.3rem 0;
@@ -412,7 +412,7 @@ body.right-collapsed .right-panel-tab svg { transform: scaleX(1); }
   color: var(--accent);
 }
 .thoughts-compose-wrap.drag-over {
-  outline: 2px dashed var(--accent);
+  outline: 2px dashed var(--accent-ink, var(--accent));
   outline-offset: -4px;
 }
 .compose-image-preview[hidden] { display: none !important; }
@@ -459,7 +459,7 @@ body.right-collapsed .right-panel-tab svg { transform: scaleX(1); }
   margin: 0.3rem 0 0 3.3rem; overflow: hidden;
 }
 .compose-upload-bar-fill {
-  height: 100%; background: var(--accent);
+  height: 100%; background: var(--accent-ink, var(--accent));
   width: 0%; transition: width 0.3s;
 }
 .compose-poll {
@@ -538,10 +538,10 @@ body.right-collapsed .right-panel-tab svg { transform: scaleX(1); }
   margin-bottom: 0.35rem; cursor: pointer;
   overflow: hidden;
 }
-.post-poll-option:hover { border-color: var(--accent); }
-.post-poll-option.voted { border-color: var(--accent); }
+.post-poll-option:hover { border-color: var(--accent-ink, var(--accent)); }
+.post-poll-option.voted { border-color: var(--accent-ink, var(--accent)); }
 .post-poll-bar {
-  position: absolute; inset: 0; background: var(--accent);
+  position: absolute; inset: 0; background: var(--accent-ink, var(--accent));
   opacity: 0.15; transform-origin: left; transition: width 0.3s;
 }
 .post-poll-label {
@@ -657,7 +657,7 @@ body.nav-collapsed .explore-overlay { left: 0; }
   background: none; border: 1px solid var(--border); border-radius: 999px;
   padding: 0.35rem 0.85rem; font-size: 0.8rem; font-weight: 600; color: var(--text);
 }
-.ghost-btn:hover { border-color: var(--accent); color: var(--accent); }
+.ghost-btn:hover { border-color: var(--accent-ink, var(--accent)); color: var(--accent-ink, var(--accent)); }
 .accent-btn {
   background: var(--accent); color: #fff; border: none; border-radius: 999px;
   padding: 0.55rem 1.15rem; font-weight: 600;
@@ -761,7 +761,7 @@ body.nav-collapsed .explore-overlay { left: 0; }
   display: block; background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
   padding: 1rem; cursor: pointer; text-decoration: none; color: inherit;
 }
-.explore-card:hover { border-color: var(--teal); }
+.explore-card:hover { border-color: var(--accent-ink, var(--accent)); }
 .explore-card-tag { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.3rem; }
 .explore-card-title { font-weight: 700; margin-bottom: 0.25rem; }
 .explore-card-snippet { font-size: 0.82rem; color: var(--text-muted); }
@@ -794,18 +794,18 @@ body.nav-collapsed .explore-overlay { left: 0; }
   padding: 0.55rem 1rem; color: var(--text-light);
   border-bottom: 2px solid transparent; margin-bottom: -1px;
 }
-.conv-modal-tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+.conv-modal-tab.active { color: var(--accent-ink, var(--accent)); border-bottom-color: var(--accent-ink, var(--accent)); }
 .conv-modal-field { display: flex; flex-direction: column; gap: 0.28rem; margin-bottom: 0.85rem; }
 .conv-modal-field label {
   font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em;
-  text-transform: uppercase; color: var(--teal);
+  text-transform: uppercase; color: var(--accent-ink, var(--accent));
 }
 .conv-modal-field input {
   font: inherit; font-size: 0.95rem; color: var(--text); background: var(--bg);
   border: 1px solid var(--border); padding: 0.58rem 0.8rem;
   outline: none; border-radius: 8px;
 }
-.conv-modal-field input:focus { border-color: var(--accent); }
+.conv-modal-field input:focus { border-color: var(--accent-ink, var(--accent)); }
 .conv-modal-submit {
   width: 100%; padding: 0.72rem; border: none; cursor: pointer; border-radius: 50px;
   background: var(--nav-bg); color: #fff;
@@ -843,7 +843,7 @@ body.nav-collapsed .explore-overlay { left: 0; }
   cursor: pointer;
 }
 .conv-modal-check input { margin-top: 0.2rem; flex-shrink: 0; }
-.conv-modal-check a { color: var(--teal); }
+.conv-modal-check a { color: var(--accent-ink, var(--accent)); }
 .conv-guest-btn {
   width: 100%; padding: 0.4rem; margin-top: 0.4rem;
   background: transparent; border: none; cursor: pointer;
@@ -957,7 +957,42 @@ body.legal-page {
 }
 .legal-doc p, .legal-doc li { color: var(--text-muted); margin-bottom: 0.7rem; }
 .legal-doc ul { padding-left: 1.2rem; margin-bottom: 1rem; }
-.legal-doc a { color: var(--teal); }
+/* praychat dark-audit fix (2026-12-09): legal pages load only styles.css, whose :root is dark.
+   Default them to Light. If a theme script ever sets html[data-theme] on these pages, follow it. */
+body.legal-page {
+  color-scheme: light;
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --text: #0f1419;
+  --text-muted: #536471;
+  --text-light: #536471;
+  --border: #eff3f4;
+  --accent-ink: #4338a8;
+  --legal-footer-bg: #ffffff;
+  --legal-footer-ink: #0f1419;
+  background: var(--bg);
+  color: var(--text);
+}
+html[data-theme="dark"] body.legal-page {
+  color-scheme: dark;
+  --bg: #15202B;
+  --surface: #15202B;
+  --text: #e7e9ea;
+  --text-muted: #8b98a5;
+  --text-light: #8b98a5;
+  --border: #2f3336;
+  --accent-ink: #a9a4f5;
+  --legal-footer-bg: #15202B;
+  --legal-footer-ink: #e7e9ea;
+}
+.legal-doc a { color: var(--accent-ink, #4338a8); }
+.legal-doc a:focus-visible,
+body.legal-page a:focus-visible {
+  outline: 2px solid var(--accent-ink, #4338a8);
+  outline-offset: 2px;
+}
+/* Poll result bar is decorative (the % label carries the data); a touch stronger in dark. */
+html[data-subx-shell][data-theme="dark"] .post-poll-bar { opacity: 0.22; }
 
 .porch-btns { display: flex; gap: 0.45rem; margin: 0.45rem 0 0.2rem; flex-wrap: wrap; }
 .porch-btn {
@@ -973,9 +1008,8 @@ body.legal-page {
 }
 .porch-btn:hover { background: rgba(255,255,255,0.16); }
 .porch-btn-picked {
-  border-color: var(--accent);
-  background: rgba(224, 122, 61, 0.28);
-  box-shadow: inset 0 0 0 1px var(--accent);
+  border-color: var(--accent-ink, var(--accent));
+  box-shadow: inset 0 0 0 1px var(--accent-ink, var(--accent));
 }
 .porch-tally {
   font-size: 0.75rem;
@@ -1429,7 +1463,7 @@ body.legal-page {
 .nav-nest-add:hover,
 .nav-nest-add:focus-visible {
   color: var(--nav-hover);
-  border-color: var(--accent);
+  border-color: var(--accent-ink, var(--accent));
   outline: none;
 }
 .nav-nests .nav-social-link {
